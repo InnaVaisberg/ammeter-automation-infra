@@ -1,31 +1,19 @@
-# Python
 __pycache__/
 *.py[cod]
-.Python
 .venv/
 venv/
-ENV/
-env/
 
-# Test / build artifacts
 .pytest_cache/
-coverage.xml
-htmlcov/
-dist/
 build/
-*.egg-info/
+dist/
 
-# IDE
 .idea/
 .vscode/
 
-# OS
-.DS_Store
-Thumbs.db
-
-# Results (generated artifacts)
-results/**
+results/run_*
 !results/.gitkeep
+results/junit.xml
+results/report.html
+results/allure/
 
-# Local scripts/output
 *.log
