@@ -1,0 +1,49 @@
+{
+  "run_id": "run_1092dd59",
+  "created_at_utc": "2026-02-01T12:40:36.456199+00:00",
+  "config": {
+    "io": {
+      "connect_timeout_s": 2.0,
+      "read_timeout_s": 2.0,
+      "retry": {
+        "attempts": 3,
+        "backoff_ms": 200
+      }
+    },
+    "sampling": {
+      "count": 21,
+      "interval_ms": 100
+    },
+    "validation": {
+      "min_samples": 1,
+      "median_range": {
+        "min": 0.0,
+        "max": 1000.0
+      }
+    },
+    "results": {
+      "output_dir": "results",
+      "run_id_prefix": "run"
+    },
+    "devices": [
+      {
+        "name": "greenlee",
+        "host": "127.0.0.1",
+        "port": 5001,
+        "command": "MEASURE_GREENLEE -get_measurement"
+      },
+      {
+        "name": "entes",
+        "host": "127.0.0.1",
+        "port": 5002,
+        "command": "MEASURE_ENTES -get_data"
+      },
+      {
+        "name": "circutor",
+        "host": "127.0.0.1",
+        "port": 5003,
+        "command": "MEASURE_CIRCUTOR -get_measurement -current"
+      }
+    ]
+  }
+}

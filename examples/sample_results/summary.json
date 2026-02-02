@@ -1,0 +1,35 @@
+{
+  "run_id": "run_1092dd59",
+  "devices": [
+    {
+      "device": "greenlee",
+      "status": "ok",
+      "n": 21,
+      "timings_ms": {
+        "wait_ms": 4,
+        "sampling_ms": 2408,
+        "analysis_ms": 0
+      }
+    },
+    {
+      "device": "entes",
+      "status": "ok",
+      "n": 21,
+      "timings_ms": {
+        "wait_ms": 12,
+        "sampling_ms": 2418,
+        "analysis_ms": 0
+      }
+    },
+    {
+      "device": "circutor",
+      "status": "ok",
+      "n": 21,
+      "timings_ms": {
+        "wait_ms": 9,
+        "sampling_ms": 2421,
+        "analysis_ms": 0
+      }
+    }
+  ]
+}
